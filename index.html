@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clima Ativo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="search-box">
+            <button class="geo-btn" id="geo-btn" title="Usar minha localização">
+                <i class="fa-solid fa-location-crosshairs"></i>
+            </button>
+            <input type="text" id="search-input" placeholder="Digite uma cidade...">
+            <button class="search-btn" id="search-btn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+
+        <div class="unit-toggle">
+            <span class="active" id="unit-c">°C</span>
+            <span>|</span>
+            <span id="unit-f">°F</span>
+        </div>
+
+        <div class="info-msg" id="info-msg"></div>
+
+        <div class="weather-card" id="weather-card">
+            <h2 id="city-name">São Paulo, BR</h2>
+            <img id="weather-icon" src="https://openweathermap.org/img/wn/10d@2x.png" alt="Ícone do Clima">
+            <h1 id="temperature">24°C</h1>
+            <p id="description">Céu limpo</p>
+
+            <div class="details">
+                <div class="col">
+                    <i class="fa-solid fa-droplet"></i>
+                    <div>
+                        <p id="humidity">65%</p>
+                        <span>Umidade</span>
+                    </div>
+                </div>
+                <div class="col">
+                    <i class="fa-solid fa-wind"></i>
+                    <div>
+                        <p id="wind-speed">12 km/h</p>
+                        <span>Vento</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
